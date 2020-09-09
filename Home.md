@@ -1,5 +1,7 @@
-# Welcome to the Wasp wiki! TODO
+# Welcome to the Wasp wiki! 
 
+## TODO not ready yet
+Most of Wasp documentation will go to this wiki
 
 ## Wasp Publisher messages
 
